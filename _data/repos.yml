@@ -1,7 +1,7 @@
 # Repository cards on the home page. page: optional link to a site page.
 - name: Tessera
   description: Framework and hardware IP library for cryptographic kernels, with automated, large-scale design space exploration.
-  github: https://github.com/cryptolets/cryptolets/tree/tessera
+  github: https://github.com/cryptolets/tessera
 - name: Locus
   description: Framework for exploring and optimizing point addition hardware for zero-knowledge proofs.
   github: https://github.com/cryptolets/cryptolets/tree/locus
