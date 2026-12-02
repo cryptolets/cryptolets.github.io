@@ -1,179 +1,85 @@
-#-------------------------------------------------------------------------------------
-# in addition to information enumerated here, a PI may _optionally_ choose to 
-# create expanded publication information in _publications/<id>.md
-#-------------------------------------------------------------------------------------
-# Publications are ordered on the Publications page by descending date.
-# Use `section: prior_relevant_work` to list items under "Prior Relevant Work".
-#-------------------------------------------------------------------------------------
-# the 'id' field is the unique identifier used for tagging and md files
-#-------------------------------------------------------------------------------------
-# "authors[1] lastname et al. year" (e.g., 'Wilson et al. 2021') is used as the badge label
-#-------------------------------------------------------------------------------------
+# Newest first. section: prior -> listed under "Prior relevant work".
+# Always quote arxiv IDs so YAML keeps trailing zeros.
 
-# - id: bazzano_2021 # required, must be a string (e.g., quote a pmid as "00000000")
-#   date: 2021-09-30 # the day the publication appeared
-#   doi:   10.1145/0000000.0000000 # can be missing or null
-#   arxiv: "2401.01234" # can be missing or null; ALWAYS quote it, otherwise YAML
-#                       # reads it as a number and drops any trailing zero
-#                       # (e.g. 2408.05890 becomes 2408.0589 and the link breaks)
-#   authors:  
-#     - Last AA
-#     - Lastt B
-#   title:    Title of the manuscript
-#   journal:  Journal or other source
-#   citation: xxxx  # typically volume(issue):page-page, or an online publication id
-#   year:     2021
-#   url:      null # a non-PubMed (Central) link; used only if pmid and pmcid are both null
-#   abstract: text # typically entered using the CMS, use on card
-#   badges:
-#     - TYPE=ID # e.g. person=John_Doe, project=project1 (no spaces)
-      
-# TODO: the `date` fields on the Locus and LLM4SecurePQC entries below are placeholders
-# chosen to produce the requested newest-first ordering (Locus, LLM4PQC, LLM4SecurePQC).
-# Replace each with the actual publication/presentation date once confirmed.
-
-- id: locus_2026
-  date:  2026-11-01 # TODO: confirm actual ICCAD 2026 presentation date
-  doi:  null
+- title: "Locus: A Framework for Exploring and Optimizing Point Addition Hardware for Zero-Knowledge Proofs"
+  authors: Gaurav Kuwar, Alhad Daftardar, Jianqiao Mo, Siddharth Garg, Brandon Reagen
+  venue: ICCAD 2026
+  venue_full: 45th IEEE/ACM International Conference on Computer-Aided Design
+  year: 2026
   arxiv: "2609.18846"
-  authors:
-    - Gaurav Kuwar
-    - Alhad Daftardar
-    - Jianqiao Mo
-    - Siddharth Garg
-    - Brandon Reagen
-  title:    Locus - A Framework for Exploring and Optimizing Point Addition Hardware for Zero-Knowledge Proofs
-  journal:  IEEE/ACM International Conference on Computer-Aided Design (ICCAD)
-  year:     2026
-  url: https://github.com/cryptolets/cryptolets/tree/locus
+  code: https://github.com/cryptolets/cryptolets/tree/locus
+  summary: Generates ASIC and FPGA point-addition hardware for many curves and explores 1,000+ design points. 2.71x geomean speedup and 3.11x area reduction vs prior ASICs at 12nm.
 
-- id: zkduel_2026
-  date:  2026-10-31 # TODO: confirm actual HASP 2026 workshop date
-  doi:  null
-  arxiv: null
-  authors:
-    - Samarth Narang
-    - Alhad Daftardar
-    - Brandon Reagen
-  title:    zkDuel - Characterizing SumCheck Prover Kernels across GPU Programming Models
-  journal:  International Workshop on Hardware and Architectural Support for Security and Privacy (HASP)
-  year:     2026
-  url: https://github.com/snarang181/zk-duel
+- title: "zkDuel: Characterizing SumCheck Prover Kernels across GPU Programming Models"
+  authors: Samarth Narang, Alhad Daftardar, Brandon Reagen
+  venue: HASP 2026
+  venue_full: 15th Workshop on Hardware and Architectural Support for Security and Privacy, at MICRO 2026
+  year: 2026
+  doi: 10.1145/3857307.3857312
+  code: https://github.com/snarang181/zk-duel
 
-- id: proofs_meet_hardware_2026
-  date:  2026-06-15
-  doi:  null
+- title: "When Proofs Meet Hardware: Comparing NTT and SumCheck in Zero-Knowledge Systems"
+  authors: Jianqiao Mo, Alhad Daftardar, Barath GaneshKumar, Kaiyue Guo, Hong Wang, Benedikt Bünz, Siddharth Garg, Brandon Reagen
+  venue: arXiv 2026
+  venue_full: arXiv preprint
+  year: 2026
   arxiv: "2606.16146"
-  authors:
-    - Jianqiao Mo
-    - Alhad Daftardar
-    - Barath GaneshKumar
-    - Kaiyue Guo
-    - Hong Wang
-    - Benedikt Bünz
-    - Siddharth Garg
-    - Brandon Reagen
-  title:    When Proofs Meet Hardware - Comparing NTT and SumCheck in Zero-Knowledge Systems
-  journal:  arXiv preprint
-  year:     2026
-  url: https://arxiv.org/abs/2606.16146
+  summary: First system-level comparison of NTT- and SumCheck-based proving under equal SRAM and bandwidth budgets. SumCheck wins for high-degree polynomials; NTT can win at medium sizes.
 
-- id: llm4pqc_2026
-  date:  2026-04-20
-  doi:  10.23919/DATE69613.2026.11539440
-  arxiv: null
-  authors:
-    - Buddhi Perera
-    - Zeng Wang
-    - Weihua Xiao
-    - Mohammed Nabeel
-    - Ozgur Sinanoglu
-    - Johann Knechtel
-    - Ramesh Karri
-  title:    LLM4PQC - Accurate and Efficient Synthesis of PQC Cores by Feedback-Driven LLMs (Focus Session)
-  journal:  Design, Automation & Test in Europe Conference (DATE)
-  year:     2026
-  url: null
+- title: "LLM4PQC: Accurate and Efficient Synthesis of PQC Cores by Feedback-Driven LLMs (Focus Session)"
+  authors: Buddhi Perera, Zeng Wang, Weihua Xiao, Mohammed Nabeel, Ozgur Sinanoglu, Johann Knechtel, Ramesh Karri
+  venue: DATE 2026
+  venue_full: 29th Design, Automation & Test in Europe Conference
+  year: 2026
+  doi: 10.23919/DATE69613.2026.11539440
+  arxiv: "2602.09919"
+  code: https://github.com/cryptolets/LLM4PQC
+  summary: LLM feedback loop that turns NIST PQC reference C into synthesizable HLS C, checked by C compile, C sim, and RTL sim.
 
-- id: llm4securepqc_2026
-  date:  2026-03-01 # TODO: confirm actual VTS 2026 presentation date
-  doi:  10.1109/VTS69484.2026.11563321
-  arxiv: null
-  authors:
-    - M. Nabeel
-    - B. Perera
-    - Z. Wang
-    - O. Sinanoglu
-    - J. Knechtel
-    - R. Karri
-  title:    LLM4SecurePQC - LLM-Driven and Side-Channel Resilient Hardware Synthesis of PQC Cores
-  journal:  IEEE 44th VLSI Test Symposium (VTS)
-  year:     2026
-  url: null
+- title: "LLM4SecurePQC: LLM-Driven and Side-Channel Resilient Hardware Synthesis of PQC Cores"
+  authors: Mohammed Nabeel, Buddhi Perera, Zeng Wang, Ozgur Sinanoglu, Johann Knechtel, Ramesh Karri
+  venue: VTS 2026
+  venue_full: 44th IEEE VLSI Test Symposium
+  year: 2026
+  doi: 10.1109/VTS69484.2026.11563321
+  code: https://github.com/cryptolets/LLM4PQC
 
-- id: zkphire_2026
-  date:  2026-01-31
-  doi:  null
+- title: "zkPHIRE: A Programmable Accelerator for ZKPs over HIgh-degRee, Expressive Gates"
+  authors: Alhad Daftardar, Jianqiao Mo, Joey Ah-kiow, Benedikt Bünz, Ramesh Karri, Siddharth Garg, Brandon Reagen
+  venue: HPCA 2026
+  venue_full: 32nd IEEE International Symposium on High-Performance Computer Architecture
+  year: 2026
+  doi: 10.1109/HPCA68181.2026.11408480
   arxiv: "2508.16738"
-  authors:
-    - Alhad Daftardar
-    - Jianqiao Mo
-    - Joey Ah-kiow
-    - Benedikt Bünz
-    - Ramesh Karri
-    - Siddharth Garg
-    - Brandon Reagen
-  title:    zkPHIRE - A Programmable Accelerator for ZKPs over HIgh-degRee, Expressive Gates
-  journal:  IEEE International Symposium on High-Performance Computer Architecture (HPCA)
-  year:     2026
-  url: https://arxiv.org/abs/2508.16738
+  summary: Programmable SumCheck unit for high-degree custom gates inside a full HyperPlonk accelerator. 1486x over CPU and 11.87x over prior state of the art at iso-area.
 
-- id: MTU_2025
-  section: prior_relevant_work
-  date:  2025-10-19
-  doi:  10.1145/3768725.3768737
+- title: "MTU: The Multifunction Tree Unit for Accelerating Zero-Knowledge Proofs"
+  section: prior
+  authors: Jianqiao Mo, Alhad Daftardar, Joey Ah-kiow, Kaiyue Guo, Benedikt Bünz, Siddharth Garg, Brandon Reagen
+  venue: HASP 2025
+  venue_full: 14th Workshop on Hardware and Architectural Support for Security and Privacy, at MICRO 2025
+  year: 2025
+  doi: 10.1145/3768725.3768737
   arxiv: "2507.16793"
-  authors:
-    - Jianqiao Mo
-    - Alhad Daftardar
-    - Joey Ah-kiow
-    - Kaiyue Guo
-    - Benedikt Bünz
-    - Siddharth Garg
-    - Brandon Reagen
-  title:    MTU - The Multifunction Tree Unit for Accelerating Zero-Knowledge Proofs
-  journal:  The 14th International Workshop on Hardware and Architectural Support for Security and Privacy (HASP)
-  year:     2025
-  url: https://arxiv.org/abs/2507.16793
+  award: Best Paper Nominee
+  summary: Hybrid traversal for binary-tree ZKP workloads (SumCheck, Merkle trees). Up to 1478x over CPU at DDR-level bandwidth.
 
-- id: zkSpeed_2025
-  section: prior_relevant_work
-  date:  2025-06-21
-  doi:  10.1145/3695053.3731021
+- title: "Need for zkSpeed: Accelerating HyperPlonk for Zero-Knowledge Proofs"
+  section: prior
+  authors: Alhad Daftardar, Jianqiao Mo, Joey Ah-kiow, Benedikt Bünz, Ramesh Karri, Siddharth Garg, Brandon Reagen
+  venue: ISCA 2025
+  venue_full: 52nd Annual International Symposium on Computer Architecture
+  year: 2025
+  doi: 10.1145/3695053.3731021
   arxiv: "2504.06211"
-  authors:
-    - Alhad Daftardar
-    - Jianqiao Mo
-    - Joey Ah-kiow
-    - Benedikt Bünz
-    - Ramesh Karri
-    - Siddharth Garg
-    - Brandon Reagen
-  title:    Need for zkspeed - Accelerating hyperplonk for zero-knowledge proofs
-  journal:  The 52nd Annual International Symposium on Computer Architecture (ISCA)
-  year:     2025
-  url: https://arxiv.org/abs/2504.06211
+  summary: Full-chip HyperPlonk accelerator (SumCheck and MSM), 366 mm² and 2 TB/s. 801x geomean speedup over CPU.
 
-- id: szkp_2024
-  section: prior_relevant_work
-  date:  2024-10-14
-  doi:  10.1145/3656019.3676898
+- title: "SZKP: A Scalable Accelerator Architecture for Zero-Knowledge Proofs"
+  section: prior
+  authors: Alhad Daftardar, Brandon Reagen, Siddharth Garg
+  venue: PACT 2024
+  venue_full: 33rd International Conference on Parallel Architectures and Compilation Techniques
+  year: 2024
+  doi: 10.1145/3656019.3676898
   arxiv: "2408.05890"
-  authors:
-    - Alhad Daftardar
-    - Brandon Reagen
-    - Siddharth Garg
-  title:    SZKP - A Scalable Accelerator Architecture for Zero-Knowledge Proofs
-  journal:  The 2024 international conference on parallel architectures and compilation techniques
-  year:     2024
-  url: https://arxiv.org/abs/2408.05890
+  summary: First ASIC to run a whole zkSNARK proof on-chip, with structured dataflows for NTT and MSM. 400x over CPU.

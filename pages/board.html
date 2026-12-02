@@ -1,0 +1,18 @@
+---
+title: "Industry board of the Cryptolets program"
+eyebrow: Board
+description: "The Cryptolets board brings together industry partners working across semiconductors, computing, and cryptographic technologies."
+permalink: /board/
+---
+<section class="section">
+  <div class="wrap">
+    <div class="board">
+      {% for b in site.data.board %}
+        <a class="board-tile" href="{{ b.url }}" target="_blank" rel="noopener">
+          <img src="{{ b.logo | relative_url }}" alt="" loading="lazy">
+          <span>{{ b.name }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

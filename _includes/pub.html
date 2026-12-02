@@ -1,0 +1,14 @@
+{% assign p = include.p %}
+<article class="pub">
+  <span class="venue">{{ p.venue }}</span>
+  <div class="pub-body">
+    <h3>{{ p.title }}{% if p.award %} <span class="award">{{ p.award }}</span>{% endif %}</h3>
+    <p class="authors">{{ p.authors }}</p>
+    {% if include.full %}<p class="venue-full small muted">{{ p.venue_full }}</p>{% endif %}
+    <p class="links">
+      {% if p.arxiv %}<a href="https://arxiv.org/abs/{{ p.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
+      {% if p.doi %}<a href="https://doi.org/{{ p.doi }}" target="_blank" rel="noopener">DOI</a>{% endif %}
+      {% if p.code %}<a href="{{ p.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+    </p>
+  </div>
+</article>

@@ -1,65 +1,93 @@
-# Project team members listed below will appear on the /team page
-# Example.
-# - name: Philip J. Fry
-#   role: Delivery boy # Will appear next to name
-#   image: assets/theme/images/fry_ethan-hoover-311143-unsplash.jpg # Can be external link
-#   description: > # Can be Markdown
-#     Protagonist, from the 20th century. Many times great-uncle to Professor Hubert Farnsworth.
-#   orcid: 0000-0000-0000-0000
-#   researchgate: researchgate_username
-#   googlescholar: googlescholar_username
-#   bluesky: bluesky_username.bsky.social
-#   mastodon: https://mastodon.social/@mastodon_username
-#   twitter: twitter_username
-#   linkedin: linkedin_username
-#   github: github_username
-#   email: name@example.com
+# role is shown as on cryptolets.org/people. List order is display order. Titles come from each person's faculty page (see knowledge_base/web.md).
 
-- name: Thierry Tambe
-  role: Major PI
-  description: Stanford University
-  googlescholar: Sq2uWhYAAAAJ&hl=en
-- name: Caroline Trippel
-  role: Major PI
-  description: Stanford University
-  googlescholar: 5yqgCREAAAAJ&hl=en
-- name: Rosario Gennaro
-  role: Major PI
-  description: The City College of New York
-  googlescholar: YAZHNDUAAAAJ&hl=en
-- name: Tushar Jois
-  role: Major PI
-  description: The City College of New York
-  googlescholar: GKbceiUAAAAJ
-- name: Brandon Reagen
-  role: Major PI
-  description: New York University
-  googlescholar: cO2uYoAAAAAJ&hl=en
-- name: Siddharth Garg
-  role: Major PI
-  description: New York University
-  googlescholar: Yf8OqQQAAAAJ&hl=en
-- name: Austin Rovinski
-  role: Major PI
-  description: New York University
-  googlescholar: DG0B2xUAAAAJ&hl=en
-- name: Ramesh Karri
-  role: Major PI
-  description: New York University
-  googlescholar: o60TaTEAAAAJ&hl=en
-- name: Warren Savage
-  role: Major PI
-  description: University of Maryland, Applied Research Laboratory for Intelligence and Security
-  linkedin: warren-savage-80a167
-- name: Alhad Daftardar
-  role: Student
-  description: New York University
-  googlescholar: 4KqbcFkAAAAJ&hl=en
-- name: Jianqiao Mo
-  role: Student
-  description: New York University
-  googlescholar: rydgKnMAAAAJ&hl=en
 - name: Gaurav Kuwar
   role: Student
-  description: New York University
-  linkedin: gauravkuwar
+  short: NYU
+  affiliation: New York University
+  title: Grad Student
+  homepage: https://gauravkuwar.github.io/
+  googlescholar: cygbMkwAAAAJ
+- name: Alhad Daftardar
+  role: Student
+  short: NYU
+  affiliation: New York University
+  title: PhD Candidate
+  googlescholar: 4KqbcFkAAAAJ
+- name: Jianqiao (Cambridge) Mo
+  role: Student
+  short: NYU
+  affiliation: New York University
+  title: PhD Candidate
+  homepage: https://engineering.nyu.edu/student/jianqiao-cambridge-mo
+  googlescholar: rydgKnMAAAAJ
+- name: Brandon Reagen
+  photo: reagen
+  role: Major PI
+  short: NYU
+  affiliation: New York University
+  title: Assistant Professor
+  homepage: https://engineering.nyu.edu/faculty/brandon-reagen
+  googlescholar: cO2uYoAAAAAJ
+- name: Siddharth Garg
+  photo: garg
+  role: Major PI
+  short: NYU
+  affiliation: New York University
+  title: Professor
+  homepage: https://engineering.nyu.edu/faculty/siddharth-garg
+  googlescholar: Yf8OqQQAAAAJ
+- name: Warren Savage
+  photo: savage
+  role: Major PI
+  short: UMD ARLIS
+  affiliation: University of Maryland, Applied Research Laboratory for Intelligence and Security
+  title: Project Manager
+  linkedin: warren-savage-80a167
+- name: Ramesh Karri
+  photo: karri
+  role: Major PI
+  short: NYU
+  affiliation: New York University
+  title: Professor and Department Chair
+  homepage: https://engineering.nyu.edu/faculty/ramesh-karri
+  googlescholar: o60TaTEAAAAJ
+- name: Austin Rovinski
+  photo: rovinski
+  role: Major PI
+  short: NYU
+  affiliation: New York University
+  title: Assistant Professor
+  homepage: https://austinrovin.ski
+  googlescholar: DG0B2xUAAAAJ
+- name: Caroline Trippel
+  photo: trippel
+  role: Major PI
+  short: Stanford
+  affiliation: Stanford University
+  title: Assistant Professor
+  homepage: https://cs.stanford.edu/~trippel/
+  googlescholar: 5yqgCREAAAAJ
+- name: Thierry Tambe
+  photo: tambe
+  role: Major PI
+  short: Stanford
+  affiliation: Stanford University
+  title: Assistant Professor
+  homepage: https://profiles.stanford.edu/thierry-tambe
+  googlescholar: Sq2uWhYAAAAJ
+- name: Rosario Gennaro
+  photo: gennaro
+  role: Major PI
+  short: CCNY
+  affiliation: The City College of New York
+  title: Distinguished Professor
+  homepage: https://www.ccny.cuny.edu/profiles/rosario-gennaro
+  googlescholar: YAZHNDUAAAAJ
+- name: Tushar Jois
+  photo: jois
+  role: Major PI
+  short: CCNY
+  affiliation: The City College of New York
+  title: Assistant Professor
+  homepage: https://tjo.is/
+  googlescholar: GKbceiUAAAAJ

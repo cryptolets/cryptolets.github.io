@@ -1,0 +1,79 @@
+# One feed for everything, newest first. Pages sort by date, so order here does not matter.
+# type: Event | Talk | Paper | Press. Press items also set outlet.
+
+- date: 2026-10-31
+  type: Event
+  text: ZKARCH 2026 held in Athens with MICRO 2026.
+  url: https://baahl-nyu.github.io/zkarch2026/
+- date: 2026-10-28
+  type: Talk
+  text: "Talk 07: Thierry Tambe on CURIE, a synthesizable UCIe interface."
+  url: /speaker-series/#talk-07
+- date: 2026-09-16
+  type: Paper
+  text: Locus accepted at ICCAD 2026.
+  url: /publications/
+- date: 2026-09-09
+  type: Talk
+  text: "Talk 06: Siddharth Garg on agentic AI for HLS."
+  url: /speaker-series/#talk-06
+- date: 2026-08-12
+  type: Talk
+  text: "Talk 05: Tushar Jois on ThriftyMPC."
+  url: /speaker-series/#talk-05
+- date: 2026-07-08
+  type: Talk
+  text: "Talk 04: Rosario Gennaro on verifiable AI inference."
+  url: /speaker-series/#talk-04
+- date: 2026-06-27
+  type: Event
+  text: Cryptolets tutorial at ISCA 2026. Recordings online.
+  url: /community-building/isca-2026/
+- date: 2026-04-27
+  type: Paper
+  text: LLM4SecurePQC published at VTS 2026.
+  url: /publications/
+- date: 2026-04-20
+  type: Paper
+  text: LLM4PQC published at DATE 2026.
+  url: /publications/
+- date: 2026-06-10
+  type: Talk
+  text: "Talk 03: Austin Rovinski on automated interconnect modeling for cryptolets."
+  url: /speaker-series/#talk-03
+- date: 2026-05-13
+  type: Talk
+  text: "Talk 02: Brandon Reagen on the Cryptolets program and point addition."
+  url: /speaker-series/#talk-02
+- date: 2026-04-08
+  type: Talk
+  text: "Talk 01: Ramesh Karri on LLM4PQC. The speaker series begins."
+  url: /speaker-series/#talk-01
+- date: 2026-01-31
+  type: Paper
+  text: zkPHIRE published at HPCA 2026.
+  url: /publications/
+- date: 2025-10-27
+  type: Press
+  outlet: Washington Square News
+  text: $3.8 million Tandon project makes cybersecurity accessible
+  url: https://nyunews.com/news/2025/10/27/tandon-cybersecurity-platform-encrypted-data
+- date: 2025-10-18
+  type: Event
+  text: First ZKARCH workshop held in Seoul with MICRO 2025.
+  url: https://wp.nyu.edu/baahl/zkarch-2025
+- date: 2025-09-30
+  type: Press
+  outlet: The City College of New York
+  text: CCNY partners with NYU, Stanford on $4M project to accelerate privacy-preserving computing
+  url: https://www.ccny.cuny.edu/news/ccny-partners-nyu-stanford-4m-project-accelerate-privacy-preserving-computing
+- date: 2025-09-29
+  type: Press
+  outlet: NYU Tandon
+  text: New NYU Tandon-led project will accelerate privacy-preserving computing
+  url: https://engineering.nyu.edu/news/new-nyu-tandon-led-project-will-accelerate-privacy-preserving-computing
+- date: 2025-09-02
+  type: Press
+  outlet: CCNY Cybersecurity
+  text: NSF awards $3.8 million grant to NYU, City College and Stanford team
+  url: https://www.ccny.cuny.edu/cybersecurity/blog/nsf-awards-38-million-grant-nyucity-collegestanford-team-build-and-implement-new

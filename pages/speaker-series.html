@@ -1,0 +1,53 @@
+---
+title: Speaker Series
+eyebrow: Talks
+description: A monthly talk series on cryptographic hardware and the systems built on it. All talks are recorded on YouTube.
+permalink: /speaker-series/
+---
+<section class="section">
+  <div class="wrap narrow">
+    <div class="subscribe-bar">
+      <div>
+        <p class="subscribe-title">Interested in cryptographic hardware?</p>
+        <p class="small muted">Get an email before each talk, or catch up on past ones.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary btn-sm" href="mailto:cryptolets+subscribe@googlegroups.com">Subscribe by email</a>
+        <a class="btn btn-secondary btn-sm" href="{{ site.youtube }}" target="_blank" rel="noopener">▶ YouTube playlist</a>
+      </div>
+    </div>
+
+    <ol class="st-list">
+      {% for t in site.data.talks %}
+        <li class="st" id="talk-{{ t.number }}">
+          <div class="st-date">
+            <span class="st-day">{{ t.date | date: "%b %-d" }}</span>
+            <span class="st-year">{{ t.date | date: "%Y" }}</span>
+          </div>
+          <div class="st-main">
+            <p class="st-meta"><span class="pill pill-accent">Talk {{ t.number }}</span>{% if t.time %}<span>{{ t.time }}</span>{% endif %}</p>
+            <h3>{{ t.title }}</h3>
+            <p class="st-speaker"><a href="{{ t.speaker_url }}" target="_blank" rel="noopener">{{ t.speaker }}</a> · {{ t.affiliation }}</p>
+            <div class="st-actions">
+              {% if t.youtube %}<a href="{{ t.youtube }}" target="_blank" rel="noopener">▶ Watch on YouTube</a>{% endif %}
+              <button type="button" class="abs-toggle" aria-expanded="false" aria-controls="abs-{{ t.number }}">Abstract</button>
+              {% if t.paper %}<a href="{{ t.paper }}" target="_blank" rel="noopener">Paper</a>{% endif %}
+            </div>
+            <div class="st-abstract" id="abs-{{ t.number }}" hidden>{{ t.abstract | markdownify }}</div>
+          </div>
+        </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+<script>
+  // Open or close an abstract below its row without moving the toggle.
+  document.querySelectorAll(".abs-toggle").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var box = document.getElementById(b.getAttribute("aria-controls"));
+      var open = b.getAttribute("aria-expanded") === "true";
+      b.setAttribute("aria-expanded", String(!open));
+      box.hidden = open;
+    });
+  });
+</script>

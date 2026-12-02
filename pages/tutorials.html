@@ -1,0 +1,32 @@
+---
+title: Community Building
+eyebrow: Community
+description: Tutorials and workshops hosted by Cryptolets
+permalink: /community-building/
+redirect_from: /tutorials/
+---
+<section class="section">
+  <div class="wrap">
+    <div class="grid g-2">
+      {% for e in site.data.events %}
+        <article class="event">
+          <header>
+            <span class="tag">{{ e.kind }}</span>
+            <span class="small muted">{{ e.date | date: "%b %-d, %Y" }}</span>
+          </header>
+          <h3>{{ e.short }}</h3>
+          <p class="event-name">{{ e.name }}</p>
+          <dl class="kv">
+            <dt>Location</dt><dd>{{ e.location }}</dd>
+            <dt>Hosted with</dt><dd><a href="{{ e.host_url }}" target="_blank" rel="noopener">{{ e.host }}</a></dd>
+            <dt>Organizers</dt><dd>{{ e.organizers }}</dd>
+          </dl>
+          <p class="links small">
+            {% include link.html url=e.url text=e.link_text %}
+            {% if e.video %}<a href="{{ e.video }}" target="_blank" rel="noopener">▶ Recordings</a>{% endif %}
+          </p>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,223 @@
+<svg aria-labelledby="hero-art-title hero-art-desc" xmlns="http://www.w3.org/2000/svg" class="hero-art" viewBox="286 191 1028 618" preserveAspectRatio="xMidYMid meet" role="img">
+  <title id="hero-art-title">Cryptolets</title>
+  <desc id="hero-art-desc">Isometric view of five square silicon dies on a square interposer, linked by fine traces. A padlock is etched into the teal center die.</desc>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <g id="interposer">
+      <polygon points="296.000,491.985 800.000,782.969 800.000,798.969 296.000,507.985" style="fill:var(--surface-2)" stroke="none" stroke-width="1.5" />
+      <polygon points="1304.000,491.985 800.000,782.969 800.000,798.969 1304.000,507.985" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+      <polygon style="fill:var(--paper);stroke:var(--ink)" points="800.000,201.000 1304.000,491.985 800.000,782.969 296.000,491.985" stroke-width="1.5" />
+      <polyline points="296.000,491.985 296.000,507.985 800.000,798.969 1304.000,507.985 1304.000,491.985" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+      <polyline points="800.000,782.969 800.000,798.969" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+      <polyline points="296.000,502.985 800.000,793.969 1304.000,502.985" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polygon style="fill:var(--accent-wash);stroke:var(--accent)" points="800.000,222.824 805.400,225.942 800.000,229.059 794.600,225.942" stroke-width="1.5" />
+      <ellipse cx="807.200" cy="230.098" rx="1.464" ry="0.845" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      <ellipse cx="813.500" cy="233.736" rx="1.464" ry="0.845" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      <polygon style="fill:var(--accent-wash);stroke:var(--accent)" points="800.000,754.910 805.400,758.028 800.000,761.145 794.600,758.028" stroke-width="1.5" />
+      <ellipse cx="792.800" cy="753.871" rx="1.464" ry="0.845" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      <ellipse cx="786.500" cy="750.233" rx="1.464" ry="0.845" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+    </g>
+    <g id="interconnections">
+      <polyline points="778.400,376.630 791.000,383.905 791.000,423.395 803.600,430.670" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="772.100,380.267 783.080,386.607 783.080,426.097 797.300,434.307" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="765.800,383.905 775.160,389.309 775.160,428.799 791.000,437.945" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="759.500,387.542 767.240,392.011 767.240,431.501 784.700,441.582" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="753.200,391.179 759.320,394.713 759.320,434.203 778.400,445.219" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="939.500,437.425 922.400,447.298 873.800,447.298 854.900,458.210" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="945.800,441.062 926.900,451.974 878.300,451.974 861.200,461.847" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="952.100,444.700 931.400,456.651 882.800,456.651 867.500,465.484" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="958.400,448.337 935.900,461.327 887.300,461.327 873.800,469.121" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="964.700,451.974 940.400,466.004 891.800,466.004 880.100,472.759" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="852.200,531.475 865.700,539.270 865.700,567.329 879.200,575.123" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="845.900,535.113 857.960,542.075 857.960,570.135 872.900,578.760" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="839.600,538.750 850.220,544.881 850.220,572.941 866.600,582.398" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="833.300,542.387 842.480,547.687 842.480,575.747 860.300,586.035" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="827.000,546.025 834.740,550.493 834.740,578.552 854.000,589.672" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="705.500,508.093 693.800,514.848 629.000,514.848 611.000,525.240" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="711.800,511.730 698.480,519.420 633.680,519.420 617.300,528.877" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="718.100,515.367 703.160,523.993 638.360,523.993 623.600,532.515" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="724.400,519.005 707.840,528.565 643.040,528.565 629.900,536.152" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="806.300,326.227 832.400,311.158 875.600,311.158 1002.500,384.424" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="811.700,329.345 835.550,315.575 872.450,315.575 997.100,387.542" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="817.100,332.463 838.700,319.992 869.300,319.992 991.700,390.660" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="933.200,599.025 1047.500,533.034 1047.500,506.014 1012.400,485.749" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="938.600,602.143 1050.650,537.451 1050.650,510.431 1010.150,487.048" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="944.000,605.261 1053.800,541.868 1053.800,514.848 1007.900,488.347" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="605.600,578.241 701.000,633.320 782.000,633.320 791.900,627.604" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="600.200,581.358 697.760,637.685 778.760,637.685 794.060,628.851" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="594.800,584.476 694.520,642.049 775.520,642.049 796.220,630.098" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <polyline points="649.700,356.365 617.300,375.071 617.300,392.738" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="617.300" cy="392.738" rx="2.991" ry="1.727" stroke-width="1.5" />
+      <polyline points="656.900,360.522 621.800,380.787 621.800,398.454" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="621.800" cy="398.454" rx="2.991" ry="1.727" stroke-width="1.5" />
+      <polyline points="664.100,364.679 626.300,386.503 626.300,404.170" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="626.300" cy="404.170" rx="2.991" ry="1.727" stroke-width="1.5" />
+      <polyline points="872.900,678.526 846.800,693.595 818.000,693.595" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="818.000" cy="693.595" rx="2.991" ry="1.727" stroke-width="1.5" />
+      <polyline points="865.700,674.369 837.800,690.478 809.000,690.478" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="809.000" cy="690.478" rx="2.991" ry="1.727" stroke-width="1.5" />
+      <polyline points="858.500,670.213 828.800,687.360 800.000,687.360" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+      <ellipse style="fill:var(--paper);stroke:var(--accent)" cx="800.000" cy="687.360" rx="2.991" ry="1.727" stroke-width="1.5" />
+    </g>
+    <g id="chiplets">
+      <g id="memory-die">
+        <polygon points="608.300,340.914 735.200,414.180 735.200,417.680 608.300,344.414" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="862.100,340.914 735.200,414.180 735.200,417.680 862.100,344.414" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="735.200,267.648 862.100,340.914 735.200,414.180 608.300,340.914" stroke-width="1.5" />
+        <polyline points="608.300,340.914 608.300,344.414 735.200,417.680 862.100,344.414 862.100,340.914" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="735.200,414.180 735.200,417.680" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="612.800,327.914 735.200,398.581 735.200,411.581 612.800,340.914" style="fill:var(--paper)" stroke="none" stroke-width="1.5" />
+        <polygon points="857.600,327.914 735.200,398.581 735.200,411.581 857.600,340.914" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="735.200,257.246 857.600,327.914 735.200,398.581 612.800,327.914" stroke-width="1.5" />
+        <polyline points="612.800,327.914 612.800,340.914 735.200,411.581 857.600,340.914 857.600,327.914" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="735.200,398.581 735.200,411.581" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="735.200,266.599 841.400,327.914 735.200,389.228 629.000,327.914" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+        <polygon style="fill:var(--paper);stroke:var(--accent)" points="730.700,283.747 766.700,304.531 694.700,346.100 658.700,325.316" stroke-width="1.5" />
+        <polygon points="724.760,291.333 753.560,307.961 752.480,308.584 723.680,291.956" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="718.280,295.074 747.080,311.702 746.000,312.325 717.200,295.698" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="711.800,298.815 740.600,315.443 739.520,316.067 710.720,299.439" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="705.320,302.557 734.120,319.184 733.040,319.808 704.240,303.180" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="698.840,306.298 727.640,322.926 726.560,323.549 697.760,306.921" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="692.360,310.039 721.160,326.667 720.080,327.290 691.280,310.663" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="685.880,313.780 714.680,330.408 713.600,331.031 684.800,314.404" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="679.400,317.522 708.200,334.149 707.120,334.773 678.320,318.145" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="672.920,321.263 701.720,337.890 700.640,338.514 671.840,321.886" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--paper);stroke:var(--accent)" points="775.700,309.727 811.700,330.512 739.700,372.081 703.700,351.296" stroke-width="1.5" />
+        <polygon points="769.760,317.314 798.560,333.941 797.480,334.565 768.680,317.937" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="763.280,321.055 792.080,337.683 791.000,338.306 762.200,321.678" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="756.800,324.796 785.600,341.424 784.520,342.047 755.720,325.420" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="750.320,328.537 779.120,345.165 778.040,345.789 749.240,329.161" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="743.840,332.279 772.640,348.906 771.560,349.530 742.760,332.902" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="737.360,336.020 766.160,352.647 765.080,353.271 736.280,336.643" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="730.880,339.761 759.680,356.389 758.600,357.012 729.800,340.385" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="724.400,343.502 753.200,360.130 752.120,360.753 723.320,344.126" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="717.920,347.243 746.720,363.871 745.640,364.495 716.840,347.867" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <ellipse cx="735.200" cy="272.835" rx="2.164" ry="1.249" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      </g>
+      <g id="interface-die">
+        <polygon points="899.900,426.131 1020.500,495.759 1020.500,499.259 899.900,429.631" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="1141.100,426.131 1020.500,495.759 1020.500,499.259 1141.100,429.631" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="1020.500,356.502 1141.100,426.131 1020.500,495.759 899.900,426.131" stroke-width="1.5" />
+        <polyline points="899.900,426.131 899.900,429.631 1020.500,499.259 1141.100,429.631 1141.100,426.131" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="1020.500,495.759 1020.500,499.259" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="904.400,413.131 1020.500,480.161 1020.500,493.161 904.400,426.131" style="fill:var(--paper)" stroke="none" stroke-width="1.5" />
+        <polygon points="1136.600,413.131 1020.500,480.161 1020.500,493.161 1136.600,426.131" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--paper);stroke:var(--ink)" points="1020.500,346.100 1136.600,413.131 1020.500,480.161 904.400,413.131" stroke-width="1.5" />
+        <polyline points="904.400,413.131 904.400,426.131 1020.500,493.161 1136.600,426.131 1136.600,413.131" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="1020.500,480.161 1020.500,493.161" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="1020.500,355.453 1120.400,413.131 1020.500,470.808 920.600,413.131" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+        <polygon points="1022.300,371.042 1093.400,412.091 1025.900,451.063 954.800,410.013" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="946.700,414.690 951.020,417.184 948.140,418.846 943.820,416.352" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="956.150,420.146 960.470,422.640 957.590,424.302 953.270,421.808" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="965.600,425.601 969.920,428.096 967.040,429.758 962.720,427.264" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="975.050,431.057 979.370,433.552 976.490,435.214 972.170,432.720" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="984.500,436.513 988.820,439.008 985.940,440.670 981.620,438.176" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="993.950,441.969 998.270,444.464 995.390,446.126 991.070,443.632" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="1003.400,447.425 1007.720,449.919 1004.840,451.582 1000.520,449.088" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="1012.850,452.881 1017.170,455.375 1014.290,457.038 1009.970,454.544" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <ellipse cx="1020.500" cy="361.689" rx="2.164" ry="1.249" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      </g>
+      <g id="cryptographic-die">
+        <polygon points="655.100,488.485 800.000,572.143 800.000,575.643 655.100,491.985" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="944.900,488.485 800.000,572.143 800.000,575.643 944.900,491.985" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="800.000,404.826 944.900,488.485 800.000,572.143 655.100,488.485" stroke-width="1.5" />
+        <polyline points="655.100,488.485 655.100,491.985 800.000,575.643 944.900,491.985 944.900,488.485" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="800.000,572.143 800.000,575.643" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="659.600,475.485 800.000,556.545 800.000,569.545 659.600,488.485" style="fill:var(--paper)" stroke="none" stroke-width="1.5" />
+        <polygon points="940.400,475.485 800.000,556.545 800.000,569.545 940.400,488.485" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent);stroke:var(--ink)" points="800.000,394.425 940.400,475.485 800.000,556.545 659.600,475.485" stroke-width="1.5" />
+        <polyline points="659.600,475.485 659.600,488.485 800.000,569.545 940.400,488.485 940.400,475.485" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="800.000,556.545 800.000,569.545" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="800.000,403.778 924.200,475.485 800.000,547.191 675.800,475.485" fill="none" style="stroke:var(--accent-wash)" stroke-width="1.5" />
+        <ellipse cx="800.000" cy="411.052" rx="2.291" ry="1.323" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <path d="M 791.000,467.171 L 800.900,461.455 C 817.100,452.102 840.500,465.612 824.300,474.965 L 814.400,480.681" fill="none" style="stroke:var(--accent-wash)" stroke-width="1.6" />
+        <path d="M 785.600,464.053 L 819.800,483.798 Q 822.500,485.357 819.800,486.916 L 799.100,498.867 Q 796.400,500.426 793.700,498.867 L 759.500,479.122 Q 756.800,477.563 759.500,476.004 L 780.200,464.053 Q 782.900,462.494 785.600,464.053 Z" fill="none" style="stroke:var(--accent-wash)" stroke-width="1.6" />
+        <ellipse cx="792.800" cy="479.641" rx="3.437" ry="1.984" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polyline points="791.900,480.161 785.600,483.798" fill="none" style="stroke:var(--accent-wash)" stroke-width="1.6" />
+      </g>
+      <g id="logic-die">
+        <polygon points="423.800,539.926 552.500,614.231 552.500,617.731 423.800,543.426" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="681.200,539.926 552.500,614.231 552.500,617.731 681.200,543.426" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="552.500,465.621 681.200,539.926 552.500,614.231 423.800,539.926" stroke-width="1.5" />
+        <polyline points="423.800,539.926 423.800,543.426 552.500,617.731 681.200,543.426 681.200,539.926" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="552.500,614.231 552.500,617.731" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="428.300,526.926 552.500,598.633 552.500,611.633 428.300,539.926" style="fill:var(--paper)" stroke="none" stroke-width="1.5" />
+        <polygon points="676.700,526.926 552.500,598.633 552.500,611.633 676.700,539.926" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--paper);stroke:var(--ink)" points="552.500,455.220 676.700,526.926 552.500,598.633 428.300,526.926" stroke-width="1.5" />
+        <polyline points="428.300,526.926 428.300,539.926 552.500,611.633 676.700,539.926 676.700,526.926" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="552.500,598.633 552.500,611.633" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="552.500,464.573 660.500,526.926 552.500,589.280 444.500,526.926" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--accent)" points="551.600,480.681 585.800,500.426 506.600,546.152 472.400,526.407" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--accent)" points="593.900,505.103 631.700,526.926 601.100,544.593 563.300,522.770" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--accent)" points="555.200,527.446 593.000,549.270 552.500,572.653 514.700,550.829" stroke-width="1.5" />
+        <polygon points="487.700,523.809 490.400,525.368 485.900,527.966 483.200,526.407" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="494.000,527.446 496.700,529.005 492.200,531.603 489.500,530.044" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="500.300,531.083 503.000,532.642 498.500,535.240 495.800,533.681" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="506.600,534.721 509.300,536.280 504.800,538.878 502.100,537.319" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <ellipse cx="552.500" cy="470.808" rx="2.164" ry="1.249" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      </g>
+      <g id="io-die">
+        <polygon points="772.100,619.428 890.000,687.497 890.000,690.997 772.100,622.928" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon points="1007.900,619.428 890.000,687.497 890.000,690.997 1007.900,622.928" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="890.000,551.358 1007.900,619.428 890.000,687.497 772.100,619.428" stroke-width="1.5" />
+        <polyline points="772.100,619.428 772.100,622.928 890.000,690.997 1007.900,622.928 1007.900,619.428" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="890.000,687.497 890.000,690.997" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="776.600,606.428 890.000,671.899 890.000,684.899 776.600,619.428" style="fill:var(--paper)" stroke="none" stroke-width="1.5" />
+        <polygon points="1003.400,606.428 890.000,671.899 890.000,684.899 1003.400,619.428" style="fill:var(--accent-wash)" stroke="none" stroke-width="1.5" />
+        <polygon style="fill:var(--accent-wash);stroke:var(--ink)" points="890.000,540.956 1003.400,606.428 890.000,671.899 776.600,606.428" stroke-width="1.5" />
+        <polyline points="776.600,606.428 776.600,619.428 890.000,684.899 1003.400,619.428 1003.400,606.428" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polyline points="890.000,671.899 890.000,684.899" fill="none" style="stroke:var(--ink)" stroke-width="1.5" />
+        <polygon points="890.000,550.309 987.200,606.428 890.000,662.546 792.800,606.428" fill="none" style="stroke:var(--accent)" stroke-width="1.5" />
+        <polygon points="890.000,566.937 893.690,569.067 890.000,571.198 886.310,569.067" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,573.172 882.890,575.303 879.200,577.433 875.510,575.303" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="868.400,579.408 872.090,581.538 868.400,583.668 864.710,581.538" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="857.600,585.643 861.290,587.773 857.600,589.904 853.910,587.773" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="846.800,591.878 850.490,594.009 846.800,596.139 843.110,594.009" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="836.000,598.114 839.690,600.244 836.000,602.375 832.310,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="825.200,604.349 828.890,606.480 825.200,608.610 821.510,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,573.172 904.490,575.303 900.800,577.433 897.110,575.303" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,579.408 893.690,581.538 890.000,583.668 886.310,581.538" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,585.643 882.890,587.773 879.200,589.904 875.510,587.773" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="868.400,591.878 872.090,594.009 868.400,596.139 864.710,594.009" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="857.600,598.114 861.290,600.244 857.600,602.375 853.910,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="846.800,604.349 850.490,606.480 846.800,608.610 843.110,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="836.000,610.584 839.690,612.715 836.000,614.845 832.310,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="911.600,579.408 915.290,581.538 911.600,583.668 907.910,581.538" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,585.643 904.490,587.773 900.800,589.904 897.110,587.773" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,591.878 893.690,594.009 890.000,596.139 886.310,594.009" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,598.114 882.890,600.244 879.200,602.375 875.510,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="868.400,604.349 872.090,606.480 868.400,608.610 864.710,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="857.600,610.584 861.290,612.715 857.600,614.845 853.910,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="846.800,616.820 850.490,618.950 846.800,621.081 843.110,618.950" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="922.400,585.643 926.090,587.773 922.400,589.904 918.710,587.773" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="911.600,591.878 915.290,594.009 911.600,596.139 907.910,594.009" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,598.114 904.490,600.244 900.800,602.375 897.110,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,604.349 893.690,606.480 890.000,608.610 886.310,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,610.584 882.890,612.715 879.200,614.845 875.510,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="868.400,616.820 872.090,618.950 868.400,621.081 864.710,618.950" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="857.600,623.055 861.290,625.186 857.600,627.316 853.910,625.186" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="933.200,591.878 936.890,594.009 933.200,596.139 929.510,594.009" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="922.400,598.114 926.090,600.244 922.400,602.375 918.710,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="911.600,604.349 915.290,606.480 911.600,608.610 907.910,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,610.584 904.490,612.715 900.800,614.845 897.110,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,616.820 893.690,618.950 890.000,621.081 886.310,618.950" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,623.055 882.890,625.186 879.200,627.316 875.510,625.186" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="868.400,629.291 872.090,631.421 868.400,633.551 864.710,631.421" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="944.000,598.114 947.690,600.244 944.000,602.375 940.310,600.244" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="933.200,604.349 936.890,606.480 933.200,608.610 929.510,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="922.400,610.584 926.090,612.715 922.400,614.845 918.710,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="911.600,616.820 915.290,618.950 911.600,621.081 907.910,618.950" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,623.055 904.490,625.186 900.800,627.316 897.110,625.186" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,629.291 893.690,631.421 890.000,633.551 886.310,631.421" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="879.200,635.526 882.890,637.656 879.200,639.787 875.510,637.656" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="954.800,604.349 958.490,606.480 954.800,608.610 951.110,606.480" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="944.000,610.584 947.690,612.715 944.000,614.845 940.310,612.715" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="933.200,616.820 936.890,618.950 933.200,621.081 929.510,618.950" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="922.400,623.055 926.090,625.186 922.400,627.316 918.710,625.186" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="911.600,629.291 915.290,631.421 911.600,633.551 907.910,631.421" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="900.800,635.526 904.490,637.656 900.800,639.787 897.110,637.656" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <polygon points="890.000,641.761 893.690,643.892 890.000,646.022 886.310,643.892" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+        <ellipse cx="890.000" cy="556.545" rx="2.164" ry="1.249" style="fill:var(--accent)" stroke="none" stroke-width="1.5" />
+      </g>
+    </g>
+  </g>
+</svg>

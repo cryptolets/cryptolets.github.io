@@ -1,0 +1,66 @@
+---
+title: Cryptolets
+hero: true
+permalink: /
+---
+
+<section class="section">
+  <div class="wrap side">
+    <p class="prob-lead">Cryptographic computing is orders of magnitude too slow for practical use. Hardware acceleration is a promising way forward, but researchers are operating in silos. Closing this gap requires an open, collaborative, community effort: <strong>Cryptolets</strong>.</p>
+    <aside class="nside">
+      <div class="nside-h"><h3>News</h3><a href="{{ '/news/' | relative_url }}">All →</a></div>
+      {% assign latest = site.data.news | sort: "date" | reverse %}
+      <ul>
+        {% for n in latest limit:4 %}
+        <li><time>{{ n.date | date: "%b %-d" }}</time><span class="feed-tag feed-{{ n.type | downcase }}">{{ n.type }}</span>{% include link.html url=n.url text=n.text %}</li>
+        {% endfor %}
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Program overview</h2></div>
+    <p class="muted lead-s">Cryptolets brings together open-source hardware IP, automated design-space exploration, and community education to accelerate zero-knowledge proofs, fully homomorphic encryption and post-quantum cryptography. It is organized around practical, inspectable artifacts: source code, tutorials, talks, and reproducible design flows.</p>
+    <div class="pgrid">
+      {% for p in site.data.programs %}
+      <div class="pcard">
+        {% include icons/{{ p.icon }}.svg %}
+        <h3>{{ p.name }}</h3>
+        <p>{{ p.text }}</p>
+        <span class="pl-links">{% for l in p.links %}{% include link.html url=l.url text=l.text %}{% endfor %}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head"><h2>Impact</h2></div>
+    <div class="st5">
+      <div><b>200M+</b><span>lines of RTL generated</span></div>
+      <div><b>12+</b><span>cryptographic kernels</span></div>
+      <div><b>9</b><span>papers</span></div>
+      <div><b>15</b><span>recorded talks</span></div>
+      <div><b>{{ site.data.repos | size }}</b><span>open repositories</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Repositories</h2></div>
+    <div class="rgrid">
+      {% for r in site.data.repos %}
+      <div class="rcard">
+        <b class="rc-name">{{ r.name }}</b>
+        <p>{{ r.description }}</p>
+        <span class="pl-links">{% if r.page %}<a href="{{ r.page | relative_url }}">Page →</a>{% endif %}<a href="{{ r.github }}" target="_blank" rel="noopener">GitHub ↗</a></span>
+      </div>
+      {% endfor %}
+      <a class="rcard rmore" href="{{ site.github }}" target="_blank" rel="noopener"><b>All code on GitHub ↗</b><span>github.com/cryptolets</span></a>
+    </div>
+  </div>
+</section>

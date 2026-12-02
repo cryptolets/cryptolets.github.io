@@ -1,0 +1,158 @@
+---
+title: Cryptolets Tutorial at ISCA 2026
+eyebrow: Tutorial
+description: Building a Community and Open-Source Hardware Repository for Cryptographic Computing
+permalink: /community-building/isca-2026/
+redirect_from:
+  - /blog/2026/cryptolets-tutorial-isca2026/
+  - /tutorials/isca-2026/
+schedule:
+  - time: "1:30–2:00"
+    title: Introducing Cryptolets
+    speaker: Brandon Reagen
+    photo: reagen
+    video: ZGJ4smSP6Xw
+    abstract: In this talk I will introduce the Cryptolets program, goals, and initial accomplishments. I will explain ways to get involved and showcase initial development on modular functional units and point addition.
+  - time: "2:00–2:30"
+    title: An Open-Source and Synthesizable SystemC UCIe Interface for Connecting Cryptolet Chiplets
+    speaker: Thierry Tambe, Rishabh Sharad Pomaje
+    abstract_by: Thierry Tambe and Rishabh Sharad Pomaje
+    photo: tambe
+    video: ZZNByF8Ec_M
+    abstract: Chiplet-based architectures offer a modular path to improved performance, energy efficiency, scalability, and manufacturing yield by enabling heterogeneous systems to be composed from reusable, specialized dies. The Universal Chiplet Interconnect Express (UCIe) standard is a key enabler of this paradigm, providing an open and interoperable die-to-die interface for chiplets from diverse vendors. However, most available UCIe IP remains commercial and closed source. We present an open-source, UCIe 2.0-compliant SystemC prototype for rapid synthesis of UCIe digital controllers and system-level chiplet evaluation. The prototype supports custom, vendor-defined streaming protocols, providing a practical foundation for exploring next-generation modular architectures.
+  - time: "2:30–3:00"
+    title: Zero Knowledge Proofs
+    speaker: David Inyangson
+    photo: inyangson
+    video: 7Cbk7bf4PYw
+  - time: "3:00–3:30"
+    title: A Chiplet Interface Model for System-Level PPA Exploration
+    speaker: Austin Rovinski
+    photo: rovinski
+    video: zH68kkyMBe0
+    abstract: State-of-the-art cryptographic hardware accelerators often require a huge amount of silicon area, sometimes exceeding what can fit on a single chip. This motivates chiplet-based systems, where multiple chips are tightly integrated in one package instead of relying on one large die. In this talk, Austin Rovinski will present recent work on an automated interconnect modeling framework that simplifies chiplet interconnect modeling and enables rapid, system-level design space exploration for generic chiplet systems. A demonstration of the framework will follow later in the session.
+  - time: "3:30–3:50"
+    title: Break
+    break: true
+    row: break
+  - time: "3:50–4:20"
+    title: Automated, Scalable, and End-to-End Formal Hardware Verification
+    speaker: Caroline Trippel
+    photo: trippel
+    video: x0B-VTarXBE
+    abstract: A 2024 Siemens EDA study found that even though verification consumed more than 50% of development resources, critical bugs still escaped to silicon in more than 85% of the studied industrial hardware design projects, indicating that verification is a major bottleneck. This 20-year low in first-silicon success coincides with a near-doubling of projects featuring AI accelerators, reaching 59% since 2022. These findings reflect the proliferation of hardware accelerators whose increasing variety and complexity exacerbate the challenge of traditional verification. This talk will challenge the conventional wisdom that rigorous formal verification is a manual task reserved for experts and introduce new approaches and tools we are developing to automate, scale, and democratize formal hardware verification.
+  - time: "4:20–4:50"
+    title: Code generation for cryptographic kernels using multi-word modular arithmetic
+    speaker: Naifeng Zhang
+    photo: zhang
+    video: 0IfxB9yEjgg
+    abstract: Fully homomorphic encryption and zero-knowledge proofs are emerging as solutions for data security in distributed environments. However, widespread adoption is hindered by significant computational overhead from core cryptographic operations involving large integer arithmetic. This work presents a formalization of multi-word modular arithmetic (MoMA), which breaks down large bit-width integer arithmetic into operations on machine words. We further develop a rewrite system that implements MoMA through recursive rewriting of data types for compatibility with compiler infrastructures and code generators. We evaluate MoMA by generating cryptographic kernels, including BLAS operations and the number theoretic transform, targeting multiple GPUs. Our MoMA-based BLAS operations outperform state-of-the-art multi-precision libraries by orders of magnitude, and MoMA-based NTTs achieve near-ASIC performance on commodity GPUs.
+  - time: "4:50–5:05"
+    title: The Cryptolets Design Challenge
+    speaker: Warren Savage
+    photo: savage
+    video: r52dbNk6ODE
+    abstract: I will explain the challenge and how you can get access to free silicon.
+  - time: "5:05–5:35"
+    title: Demo and Q&A session
+    speaker: Code and Demo (Alhad Daftardar, Gaurav Kuwar, Zhengping Zhu)
+    row: demo
+    video: djX3K7ZcuJc
+    abstract: Live code demo followed by Q&A.
+  - time: "5:35–6:00"
+    title: Conclusion and Networking
+    break: true
+    row: end
+organizers:
+  - name: Warren Savage
+    org: Rocksavage Technology
+  - name: Brandon Reagen
+    org: NYU
+  - name: Siddharth Garg
+    org: NYU
+  - name: Austin Rovinski
+    org: NYU
+  - name: Ramesh Karri
+    org: NYU
+  - name: Caroline Trippel
+    org: Stanford
+  - name: Thierry Tambe
+    org: Stanford
+  - name: Tushar Jois
+    org: CUNY
+  - name: Rosario Gennaro
+    org: CUNY
+  - name: Alhad Daftardar
+    org: NYU
+  - name: Gaurav Kuwar
+    org: NYU
+  - name: Jianqiao Mo
+    org: Website Support, NYU
+---
+<section class="section">
+  <div class="wrap about-cols">
+    <div class="prose">
+      <p>Zero-knowledge proofs and fully homomorphic encryption give strong guarantees for privacy, integrity and verifiability, but today they are too slow and too hard to build. Cryptolets, an NSF CIRC Grand project, is building an open hardware ecosystem to change that: reusable hardware building blocks, chiplet-aware design flows and shared evaluation infrastructure.</p>
+      <p>This half-day tutorial covers:</p>
+      <ul>
+        <li>The Cryptolets vision, and how to get involved</li>
+        <li>Open-source hardware IP, and chiplet-aware design and EDA flows</li>
+        <li>Benchmarking and verification infrastructure for reproducible comparisons</li>
+        <li>Modular, extensible accelerators instead of one-off designs</li>
+      </ul>
+    </div>
+    <aside class="event-side">
+      <div class="event-card">
+        <dl class="kv">
+          <dt>Event</dt><dd><a href="https://iscaconf.org/isca2026/program/workshops.php" target="_blank" rel="noopener">ISCA 2026</a> Tutorial</dd>
+          <dt>Date</dt><dd>June 27, 2026 (Saturday afternoon, half day)</dd>
+          <dt>Location</dt><dd>ISCA 2026 Conference Venue, Room 301B</dd>
+        </dl>
+      </div>
+      <div class="callout callout-sm">
+        <h3>Watch the Tutorial</h3>
+        <p>The Cryptolets ISCA 2026 tutorial recordings are available on YouTube.</p>
+        <a class="btn btn-primary btn-sm" href="https://www.youtube.com/watch?v=ZGJ4smSP6Xw&amp;list=PLSvH1j6oReOs" target="_blank" rel="noopener">▶ Watch the tutorial playlist</a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap narrow">
+    <div class="section-head"><h2>Schedule</h2></div>
+    <p class="sched-note"><strong>Saturday June 27, 2026</strong> <em class="muted">(all times are local conference time)</em></p>
+    <ol class="program">
+      {% for s in page.schedule %}
+        {% if s.break %}
+          <li class="prog-break"><span class="prog-time">{{ s.time }}</span><span>{{ s.title }}</span></li>
+        {% else %}
+          <li class="prog-item{% if s.row %} row-{{ s.row }}{% endif %}" id="speaker{{ forloop.index }}">
+            <span class="prog-time">{{ s.time }}</span>
+            <div class="prog-body">
+              <div class="prog-head">
+                {% if s.photo %}<img src="{{ '/assets/img/people/' | append: s.photo | append: '.jpg' | relative_url }}" alt="" width="56" height="56" loading="lazy">{% endif %}
+                <div>
+                  <h3>{{ s.title }}</h3>
+                  <p class="prog-speaker">{{ s.speaker }}{% if s.video %} · <a href="https://youtu.be/{{ s.video }}" target="_blank" rel="noopener">▶ Video</a>{% endif %}</p>
+                </div>
+              </div>
+              {% if s.abstract %}<details class="prog-abstract"><summary>Abstract</summary><p>{{ s.abstract }}</p></details>{% endif %}
+            </div>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap narrow">
+    <div class="section-head"><h2>Organizers</h2></div>
+    <ul class="organizers">
+      {% for o in page.organizers %}<li>{{ o.name }} <span class="muted">({{ o.org }})</span></li>
+      {% endfor %}
+    </ul>
+    <p class="muted closing">For more details, contact the organizers or visit <a href="https://iscaconf.org/isca2026/program/workshops.php" target="_blank" rel="noopener">ISCA 2026</a>.</p>
+  </div>
+</section>

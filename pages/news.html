@@ -1,0 +1,46 @@
+---
+title: News
+eyebrow: Updates
+description: Talks, papers, events and press coverage from the Cryptolets program.
+permalink: /news/
+---
+{% assign items = site.data.news | sort: "date" | reverse %}
+{% assign years = items | group_by_exp: "n", "n.date | date: '%Y'" %}
+{% assign types = items | map: "type" | uniq | sort %}
+<section class="section">
+  <div class="wrap narrow">
+    <div class="feed-filter" role="group" aria-label="Filter news">
+      <button type="button" data-filter="" aria-pressed="true">All</button>
+      {% for t in types %}<button type="button" data-filter="{{ t }}" aria-pressed="false">{{ t }}</button>{% endfor %}
+    </div>
+    {% for y in years %}
+      <div class="feed-year">
+        <div class="section-head"><h2>{{ y.name }}</h2></div>
+        <ul class="feed">
+          {% for n in y.items %}{% include news-item.html n=n fmt="%b %-d" %}{% endfor %}
+        </ul>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+<script>
+  // Show only one type of news; hide years with nothing left.
+  (function () {
+    var buttons = document.querySelectorAll(".feed-filter button");
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var f = b.dataset.filter;
+        buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        document.querySelectorAll(".feed-year").forEach(function (y) {
+          var shown = 0;
+          y.querySelectorAll(".feed-item").forEach(function (li) {
+            var on = !f || li.dataset.type === f;
+            li.hidden = !on;
+            if (on) shown++;
+          });
+          y.hidden = shown === 0;
+        });
+      });
+    });
+  })();
+</script>

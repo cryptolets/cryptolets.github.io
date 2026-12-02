@@ -1,0 +1,16 @@
+# Repository cards on the home page. page: optional link to a site page.
+- name: Tessera
+  description: Framework and hardware IP library for cryptographic kernels, with automated, large-scale design space exploration.
+  github: https://github.com/cryptolets/cryptolets/tree/tessera
+- name: Locus
+  description: Framework for exploring and optimizing point addition hardware for zero-knowledge proofs.
+  github: https://github.com/cryptolets/cryptolets/tree/locus
+- name: CLIPGen
+  description: Chiplet link IP generation and PPA modeling for 2.5D die-to-die links.
+  github: https://github.com/cryptolets/CLIPGen
+- name: Madsim
+  description: SystemC implementation of UCIe 2.0 for streaming protocols between chiplets.
+  github: https://github.com/cryptolets/madsim
+- name: LLM4PQC
+  description: Refactors post-quantum C code into synthesizable HLS C with an LLM feedback loop.
+  github: https://github.com/cryptolets/LLM4PQC

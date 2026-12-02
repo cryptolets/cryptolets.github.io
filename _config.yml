@@ -1,58 +1,29 @@
-# SITE SETTINGS
-title: Cryptolets                        # Title in top navigation bar (navbar) and <head>
-author: Cryptolets Authors                    # Used for copyright statement in footer
-baseurl: ""                   # Only required if your site is in a directory e.g. https://username.github.io/sitename
-                                        # which has url: "https://username.github.io" (no slash) and baseurl: "/sitename" (leading slash)
-                                        # A baseurl affects internal links, see http://peterdesmet.com/petridish/markdown/#links
+title: Cryptolets
+tagline: Open-source cryptographic hardware for secure computing
+email: warren.savage@rocksavage.tech
+github: https://github.com/cryptolets
+google_group: https://groups.google.com/u/1/g/cryptolets
+youtube: https://www.youtube.com/playlist?list=PL187zrvJshWlsHwoIWj6_r-GylHd1nMWG
+nsf_award: https://www.nsf.gov/awardsearch/show-award?AWD_ID=2450539
 
-# SOCIAL PROFILES
-social:
-  email: warren.savage@rocksavage.tech
-  # bluesky: bluesky_username.bsky.social
-  # mastodon: https://mastodon.social/@mastodon_username
-  # twitter: twitter_username
-  # linkedin: https://linkedin.com/company/project_name/
-  # facebook: https://facebook.com/groups/group_id/
-  # github: github_username               # Can also be a github_username/repository
-  # disqus: disqus_sitename               # Enable Disqus comments from disqus_sitename.disqus.com
-
-# THEME SETTINGS (ALL OPTIONAL)
-posts_on_home: 0                        # Show x number of latest posts on homepage, can be 0
-archive_permalink: /blog/               # Permalink of page using the archive.html layout, required when using post tags
-github_edit: true                       # Show an "edit this page" link in the footer, can also be name of branch (default: main)
-colors:
-  links: "#007bff"                      # Color for links: use a readable color that contrasts well with dark text
-  banner: "#007bff"                     # Background color for page banners: use color that contrasts well with white
-  footer: "#6c757d"                     # Background color for footer: use color that contrasts well with white
-font_serif: true                        # Font type for page content: serif (default) or slightly smaller sans-serif
-rounded_corners: true                   # Enable (default) rounded corners on boxes and buttons
-logo: /assets/theme/images/petri-dish_1f9eb.png # Logo in navbar, will be displayed with 30px height
-
-# BUILD SETTINGS
+baseurl: ""
 markdown: kramdown
-future: true                            # Publish future-dated posts (useful for upcoming events/tutorials)
-plugins:                                # If you build your site on gh-pages, only use these plugins: https://pages.github.com/versions/
+future: true
+plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-redirect-from
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
-  - node_modules
   - LICENSE
-  - package-lock.json
-  - package.json
-  - jekyll-theme-petridish.gemspec
-  - CITATION.cff
 
-# FRONTMATTER DEFAULTS
 defaults:
   - scope:
       path: ""
     values:
-      layout: default                   # Use default.html layout by default for all files
-      background: /assets/theme/images/chuttersnap-146799-unsplash.jpg
-  - scope:
-      type: posts
-    values:
-      permalink: "/blog/:year/:slug/"   # Use /blog/yyyy/{filename}/ as permalink for all posts
+      layout: default
+
+repository: cryptolets/cryptolets.github.io
+url: "https://cryptolets.org"

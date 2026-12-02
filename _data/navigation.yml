@@ -1,16 +1,41 @@
-# Links listed below will be included in your site's navbar (navigation at the top)
-
-- text: Home # Note that users can also reach the homepage by clicking the site's title on the left in the navbar
-  href: /
-- text: People
-  href: /people/
-- text: Board
-  href: /board/
-- text: Publications
-  href: /publications/
-- text: Speaker Series
-  href: /speaker-series/
-- text: Tutorials
-  href: /tutorials/
-- text: Community Building
-  href: /blog/2026/cryptolets-tutorial-isca2026/
+# Top-level items are either a link (href) or a dropdown (children).
+# Set external: true for links that leave the site.
+- text: Research
+  children:
+    - text: Publications
+      href: /publications/
+    - text: Tessera
+      href: https://github.com/cryptolets/cryptolets
+      external: true
+    - text: Locus
+      href: https://github.com/cryptolets/cryptolets/tree/locus
+      external: true
+    - text: CLIPGen
+      href: https://github.com/cryptolets/CLIPGen
+      external: true
+    - text: Madsim
+      href: https://github.com/cryptolets/madsim
+      external: true
+    - text: LLM4PQC
+      href: https://github.com/cryptolets/LLM4PQC
+      external: true
+    - text: All code on GitHub
+      href: https://github.com/cryptolets
+      external: true
+      divider: true
+- text: Community
+  children:
+    - text: Speaker Series
+      href: /speaker-series/
+    - text: Community Building
+      href: /community-building/
+    - text: ISCA 2026 Tutorial
+      href: /community-building/isca-2026/
+- text: News
+  href: /news/
+- text: About
+  children:
+    - text: People
+      href: /people/
+    - text: Board
+      href: /board/

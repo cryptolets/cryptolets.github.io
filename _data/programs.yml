@@ -1,0 +1,39 @@
+# Program overview cards on the home page, in display order.
+# icon: a file name in _includes/icons/ (without .svg).
+# links: a url that starts with "/" stays on this site. Other urls open in a new tab.
+
+- name: Hardware Generation
+  icon: hardware
+  text: Describe a cryptographic kernel once and generate many hardware designs from it, instead of writing each one by hand. The result is open hardware IP, from modular arithmetic to elliptic-curve and NTT kernels, explored across ASIC and FPGA targets for area, latency and power.
+  links:
+    - text: Tessera ↗
+      url: https://github.com/cryptolets/cryptolets
+    - text: Locus ↗
+      url: https://github.com/cryptolets/cryptolets/tree/locus
+    - text: LLM4PQC ↗
+      url: https://github.com/cryptolets/LLM4PQC
+
+- name: Formal Verification
+  icon: verification
+  text: Prove that hardware is correct, not only test it. Automated, end-to-end formal verification of hardware, and synthesis that resists side-channel attacks.
+  links:
+    - text: FAVA tutorial →
+      url: /community-building/
+
+- name: Chiplet Simulators
+  icon: chiplets
+  text: Model how dies talk to each other. CLIPGen characterizes 2.5D die-to-die links for energy, delay and area per bit. Madsim is a synthesizable, cycle-accurate UCIe 2.0 model in SystemC.
+  links:
+    - text: CLIPGen ↗
+      url: https://github.com/cryptolets/CLIPGen
+    - text: Madsim ↗
+      url: https://github.com/cryptolets/madsim
+
+- name: Community
+  icon: community
+  text: A monthly speaker series, a half-day tutorial at ISCA 2026 and the ZKARCH workshop at MICRO. Every talk is recorded on YouTube.
+  links:
+    - text: Speaker Series →
+      url: /speaker-series/
+    - text: Community Building →
+      url: /community-building/

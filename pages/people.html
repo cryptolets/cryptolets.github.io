@@ -1,0 +1,29 @@
+---
+title: The Cryptolets Team
+eyebrow: People
+description: Faculty and students from NYU, Stanford, CCNY and UMD.
+permalink: /people/
+---
+<section class="section">
+  <div class="wrap">
+    <div class="grid g-people">
+      {% for m in site.data.team %}
+        {% assign names = m.name | split: " " %}
+        <article class="person">
+          {% if m.photo %}<img class="avatar avatar-img" src="{{ '/assets/img/people/' | append: m.photo | append: '.jpg' | relative_url }}" alt="" width="64" height="64" loading="lazy">{% else %}<div class="avatar" aria-hidden="true">{{ names.first | slice: 0 }}{{ names.last | slice: 0 }}</div>{% endif %}
+          <div class="person-body">
+            <h3>{{ m.name }}</h3>
+            <span class="pill pill-accent">{{ m.role }}</span>
+            <p class="small">{{ m.title }}</p>
+            <p class="small muted">{{ m.affiliation }}</p>
+            <p class="links small">
+              {% if m.homepage %}<a href="{{ m.homepage }}" target="_blank" rel="noopener">Website</a>{% endif %}
+              {% if m.googlescholar %}<a href="https://scholar.google.com/citations?user={{ m.googlescholar }}" target="_blank" rel="noopener">Scholar</a>{% endif %}
+              {% if m.linkedin %}<a href="https://linkedin.com/in/{{ m.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
+            </p>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

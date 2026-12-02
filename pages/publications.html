@@ -1,0 +1,18 @@
+---
+title: Publications
+eyebrow: Research
+permalink: /publications/
+---
+{% assign main = site.data.publications | where_exp: "p", "p.section != 'prior'" %}
+{% assign prior = site.data.publications | where: "section", "prior" %}
+<section class="section">
+  <div class="wrap">
+    <div class="pubs">{% for p in main %}{% include pub.html p=p full=true %}{% endfor %}</div>
+  </div>
+</section>
+<section class="section-alt">
+  <div class="wrap">
+    <div class="section-head"><h2>Prior relevant work</h2></div>
+    <div class="pubs">{% for p in prior %}{% include pub.html p=p full=true %}{% endfor %}</div>
+  </div>
+</section>

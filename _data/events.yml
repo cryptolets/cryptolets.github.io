@@ -1,0 +1,50 @@
+# Newest first. kind: Tutorial | Workshop
+
+- kind: Workshop
+  short: ZKARCH @ MICRO 2026
+  name: The 2nd Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation
+  date: 2026-10-31
+  location: Athens, Greece
+  host: MICRO 2026
+  host_url: https://microarch.org/micro59/
+  url: https://baahl-nyu.github.io/zkarch2026/
+  link_text: Workshop website
+  organizers: Alhad Daftardar, Jianqiao Mo, Brendan Sweezy, Brandon Reagen (NYU)
+  note: 10 talks from Michigan, Xi'an Jiaotong, Fudan, CMU, Toronto, NYU, UCL, Duke and Tsinghua.
+
+- kind: Tutorial
+  short: Cryptolets @ ISCA 2026
+  name: "Cryptolets: Building a Community and Open-Source Hardware Repository for Cryptographic Computing"
+  date: 2026-06-27
+  location: Raleigh, USA
+  host: ISCA 2026
+  host_url: https://iscaconf.org/isca2026/
+  url: /community-building/isca-2026/
+  link_text: Schedule, abstracts and recordings
+  video: https://www.youtube.com/watch?v=ZGJ4smSP6Xw&list=PLSvH1j6oReOs
+  organizers: 12 organizers from NYU, Stanford, CUNY and Rocksavage Technology
+  note: Half-day tutorial with 8 talks and a live code demo.
+
+- kind: Tutorial
+  short: FAVA @ ISCA 2026
+  name: "FAVA: Formal Hardware Verification for Architects"
+  date: 2026-06-27
+  location: Raleigh, USA
+  host: ISCA 2026
+  host_url: https://iscaconf.org/isca2026/
+  url: https://fava.stanford.edu/
+  link_text: Tutorial website
+  organizers: Caroline Trippel, Samantha Archer, Yao Hsiao (Stanford)
+  note: Hands-on sessions on RTL2MµPATH, SynthLC, RTL2µSPEC and QCMBR.
+
+- kind: Workshop
+  short: ZKARCH @ MICRO 2025
+  name: The 1st Workshop on Architectures for Zero-Knowledge Proofs and Verifiable Computation
+  date: 2025-10-18
+  location: Seoul, Korea
+  host: MICRO 2025
+  host_url: https://microarch.org/micro58/
+  url: https://wp.nyu.edu/baahl/zkarch-2025
+  link_text: Workshop website
+  organizers: Alhad Daftardar, Jianqiao Mo, Brandon Reagen, Siddharth Garg (NYU)
+  note: 8 talks, including industry talks from Irreducible, Ingonyama and Fabric Cryptography.

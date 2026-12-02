@@ -1,0 +1,6 @@
+{% assign n = include.n %}
+<li class="feed-item" data-type="{{ n.type }}">
+  <time>{{ n.date | date: include.fmt }}</time>
+  <span class="feed-tag feed-{{ n.type | downcase }}">{{ n.type }}</span>
+  <span class="feed-text">{% if n.outlet %}<span class="feed-outlet">{{ n.outlet }}:</span> {% endif %}{% include link.html url=n.url text=n.text %}</span>
+</li>

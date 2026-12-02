@@ -1,41 +1,36 @@
----
-layout: base
-description: Default template for pages and posts, with contained width.
----
-
-<div class="row">
-  {% if page.toc %}
-  <div class="col-md-10 col-lg-3 mx-auto">
-    <div class="toc">
-      <h6>On this page</h6>
-      {% include toc.html
-        html=content
-        sanitize=true
-        h_min=2
-        h_max=3
-      %}
-    </div>
-  </div>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }} · {{ site.tagline }}{% else %}{{ page.title }} · {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.tagline }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
+  <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  {% include nav.html %}
+  {% if page.hero %}
+    {% include hero.html %}
+  {% else %}
+    <header class="banner">
+      <div class="wrap">
+        {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+        <h1>{{ page.title }}</h1>
+        {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+      </div>
+    </header>
   {% endif %}
-  <div class="{{ page.content_col_classes | default: 'col-md-10 col-lg-8 order-lg-first mx-auto' }}">
-
-    {{ content }}
-
-    {% if page.comments %}
-      <div id="disqus_thread"></div>
-      <script>
-        // Configuration variables: https://disqus.com/admin/universalcode/#configuration-variables
-        var disqus_config = function () {
-          this.page.url = "{{ page.url | absolute_url }}";
-        };
-        (function() { // Don't edit below this line
-          var d = document, s = d.createElement("script");
-          s.src = "https://{{ site.social.disqus }}.disqus.com/embed.js";
-          s.setAttribute("data-timestamp", +new Date());
-          (d.head || d.body).appendChild(s);
-        })();
-      </script>
-      <noscript>Please enable JavaScript to view the <a href="https://disqus.com/?ref_noscript" rel="nofollow">comments powered by Disqus.</a></noscript>
-    {% endif %}
-  </div>
-</div>
+  <main>{{ content }}</main>
+  {% include footer.html %}
+  <script>
+    document.querySelector(".theme-toggle").addEventListener("click", function () {
+      var r = document.documentElement;
+      r.dataset.theme = r.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", r.dataset.theme); } catch (e) {}
+    });
+  </script>
+</body>
+</html>
